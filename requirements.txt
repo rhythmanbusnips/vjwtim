@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+psutil>=5.9,<8
+PySide6>=6.7,<7
+tzdata>=2024.1; platform_system == "Windows"
