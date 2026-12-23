@@ -38,7 +38,7 @@ pluggy==1.6.0
 psutil==7.2.2
 py-serializable==2.1.0
 Pygments==2.20.0
-pyinstaller-hooks-contrib==2026.6
+pyinstaller-hooks-contrib==2026.11
 pyinstaller==6.22.0
 pyparsing==3.3.2
 PySide6_Addons==6.11.1
